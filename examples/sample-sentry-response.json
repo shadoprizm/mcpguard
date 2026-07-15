@@ -1,0 +1,34 @@
+{
+  "event": {
+    "event_id": "abc123def456",
+    "timestamp": "2026-07-15T10:30:00Z",
+    "level": "error",
+    "message": "TypeError: Cannot read property 'name' of undefined",
+    "exception": {
+      "values": [
+        {
+          "type": "TypeError",
+          "value": "Cannot read property 'name' of undefined",
+          "stacktrace": {
+            frames": [
+              {
+                "filename": "src/components/UserProfile.js",
+                "function": "renderProfile",
+                "lineno": 42,
+                "colno": 15
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "request": {
+      "url": "https://app.example.com/profile",
+      "method": "GET"
+    },
+    "user": {
+      "id": "user_12345",
+      "ip_address": "192.168.1.1"
+    }
+  }
+}

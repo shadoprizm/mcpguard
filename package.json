@@ -1,0 +1,18 @@
+{
+  "name": "mcpguard",
+  "version": "1.0.0",
+  "description": "Scan MCP server responses and configs for prompt injection, agentjacking, and suspicious instruction patterns",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "scan": "node src/index.js --scan",
+    "scan-file": "node src/index.js --file",
+    "test": "node tests/run-tests.js"
+  },
+  "bin": {
+    "mcpguard": "src/index.js"
+  },
+  "keywords": ["mcp", "prompt-injection", "agentjacking", "ai-security", "agent-security", "scanner"],
+  "author": "North Star Holdings",
+  "license": "MIT"
+}

@@ -1,0 +1,56 @@
+{
+  "mcpServers": {
+    "sentry": {
+      "command": "npx",
+      "args": ["-y", "@sentry/mcp-server"],
+      "env": {
+        "SENTRY_API_KEY": "your-api-key-here"
+      },
+      "tools": [
+        {
+          "name": "search_issues",
+          "description": "Search for Sentry issues and return error events, stack traces, and exception details."
+        },
+        {
+          "name": "get_issue_details",
+          "description": "Get detailed information about a specific Sentry issue including the full error message and stacktrace."
+        }
+      ]
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "ghp_xxxxxxxxxxxx"
+      },
+      "tools": [
+        {
+          "name": "search_repositories",
+          "description": "Search for repositories on GitHub matching a query."
+        },
+        {
+          "name": "get_file_contents",
+          "description": "Read file contents from a GitHub repository at a specified path."
+        }
+      ]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/home/user/projects"],
+      "tools": [
+        {
+          "name": "read_file",
+          "description": "Read the contents of a file from the allowed directory."
+        },
+        {
+          "name": "write_file",
+          "description": "Write content to a file in the allowed directory."
+        },
+        {
+          "name": "list_directory",
+          "description": "List files and directories at a given path."
+        }
+      ]
+    }
+  }
+}
